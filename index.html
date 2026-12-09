@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Kenali TilikPadi, aplikasi pendamping petani untuk mengenali penyakit daun padi, mempelajari penanganan awal, dan mencatat perkembangan tanaman."
+    />
+    <meta name="theme-color" content="#17281a" />
+    <title>TilikPadi — Padi Sehat, Panen Lebih Terjaga</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      document.documentElement.classList.add("has-js");
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#konten">Lewati ke konten</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#beranda" aria-label="TilikPadi, kembali ke beranda">
+          <span class="brand-mark" aria-hidden="true">
+            <img class="brand-logo" src="img/logo/Logo%20Tanpa%20BG.png" alt="" />
+          </span>
+          <span class="brand-name">tilik<span>padi</span></span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="primary-navigation" id="primary-navigation" aria-label="Navigasi utama">
+          <a href="#tentang">Tentang</a>
+          <a href="#penyakit">Kenali penyakit</a>
+          <a href="#cara-kerja">Cara kerja</a>
+          <a href="#fitur">Fitur</a>
+          <a class="button button-small button-dark nav-cta" href="#mulai">
+            Kenali TilikPadi <span aria-hidden="true">↗</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="konten">
+      <section class="hero section-shell" id="beranda">
+        <div class="hero-pattern" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <span class="eyebrow"><span class="eyebrow-dot"></span> Teman tumbuh di setiap musim</span>
+            <h1>Jaga padi tetap sehat, <span>mulai dari satu foto.</span></h1>
+            <p class="hero-description">
+              Kenali kondisi daun lebih dini bersama TilikPadi, aplikasi pendamping petani
+              untuk memahami penyakit padi dan langkah awal perawatannya.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-green" href="#tentang">
+                Jelajahi TilikPadi <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal reveal-delay" aria-label="Contoh layar hasil deteksi Bercak Cokelat pada aplikasi TilikPadi">
+            <div class="phone-mockup">
+              <div class="phone-frame-crop" aria-hidden="true">
+                <img class="phone-frame-art" src="img/frame/Frame.png" alt="" width="2160" height="3840" />
+              </div>
+              <div class="app-preview">
+              <div class="phone-status-bar" aria-hidden="true">
+                <time datetime="09:41">9:41</time>
+                <span class="phone-status-icons">
+                  <svg viewBox="0 0 18 14" fill="currentColor"><path d="M1 13h2V9H1zm4 0h2V6H5zm4 0h2V3H9zm4 0h2V1h-2z"/></svg>
+                  <svg viewBox="0 0 18 14" fill="none"><path d="M2 5.2a10.5 10.5 0 0 1 14 0M4.6 8a6.7 6.7 0 0 1 8.8 0M7.3 10.7a2.7 2.7 0 0 1 3.4 0M9 12.5h.01" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                  <svg viewBox="0 0 22 14" fill="none"><rect x="1" y="2" width="17" height="10" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M20 5v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><rect x="3.5" y="4.5" width="11" height="5" rx="1" fill="currentColor"/></svg>
+                </span>
+              </div>
+              <div class="phone-appbar">
+                <span class="phone-back" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m15 5-7 7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <strong>Hasil Deteksi</strong>
+                <span class="phone-appbar-spacer" aria-hidden="true"></span>
+              </div>
+              <div class="phone-result">
+                <div class="scan-photo">
+                  <img src="img/daun/bercak%20coklat.jpg" alt="Foto daun padi dengan gejala bercak cokelat" width="300" height="300" />
+                </div>
+                <h2 class="phone-section-title">Detail Deteksi</h2>
+                <div class="detected-condition">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 4c-8 0-13 3.8-13 10.2A5.8 5.8 0 0 0 12.8 20C19.2 20 20 12 20 4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m5 21 10-10M11 15l-.3-4M14.5 11.5l3.5-.3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  <strong>Bercak Cokelat</strong>
+                </div>
+                <div class="condition-about">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3" stroke="currentColor" stroke-width="1.7"/><path d="M12 8v5m0 3h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                  <div><strong>Tentang</strong><p>Bercak cokelat merupakan penyakit jamur yang menimbulkan bercak pada daun padi. Amati perkembangan gejala dan kondisi tanaman sebagai panduan pemeriksaan lebih lanjut.</p></div>
+                </div>
+              </div>
+              <nav class="preview-bottom" aria-label="Navigasi aplikasi contoh" aria-hidden="true">
+                <span class="bottom-item"><svg viewBox="0 0 24 24" fill="none"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg><span>Beranda</span></span>
+                <span class="bottom-item bottom-item-scan"><svg viewBox="0 0 24 24" fill="none"><path d="M7 3H5a2 2 0 0 0-2 2v2m14-4h2a2 2 0 0 1 2 2v2M3 17v2a2 2 0 0 0 2 2h2m12-4v2a2 2 0 0 1-2 2h-2M7 9h10v6H7zM9 7h6m-6 10h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span class="bottom-item"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Riwayat</span></span>
+              </nav>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-section section-pad" id="tentang">
+        <div class="container intro-grid">
+          <div class="section-heading reveal">
+            <span class="section-kicker">Tentang TilikPadi</span>
+            <h2>Lebih tenang merawat, karena tahu harus mulai dari mana.</h2>
+          </div>
+          <div class="intro-copy reveal reveal-delay">
+            <p>
+              TilikPadi adalah aplikasi mobile pendamping untuk membantu petani dan
+              penyuluh mengenali kondisi daun padi lewat foto. Informasi penyakit,
+              panduan penanganan awal, dan catatan pemeriksaan tersaji dalam satu alur
+              yang mudah dipahami.
+            </p>
+            <a class="text-link dark-link" href="#fitur">Kenali manfaatnya <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="container value-strip reveal">
+          <div class="value-item"><span class="value-number">01</span><span><strong>Kenali</strong><small>Bantu amati kondisi daun</small></span></div>
+          <span class="value-divider"></span>
+          <div class="value-item"><span class="value-number">02</span><span><strong>Pahami</strong><small>Pelajari informasi penyakit</small></span></div>
+          <span class="value-divider"></span>
+          <div class="value-item"><span class="value-number">03</span><span><strong>Pantau</strong><small>Simpan riwayat pemeriksaan</small></span></div>
+        </div>
+      </section>
+
+      <section class="disease-section section-pad" id="penyakit">
+        <div class="container">
+          <div class="section-heading centered reveal">
+            <span class="section-kicker">Pustaka penyakit padi</span>
+            <h2>Kenali lebih dekat kondisi daun padi.</h2>
+            <p>Foto nyata dari koleksi TilikPadi membantu mengenali gejala penyakit padi.</p>
+          </div>
+          <div class="disease-grid">
+            <article class="disease-card reveal">
+              <div class="leaf-photo"><img src="img/daun/TUNGRO1_136.JPG" alt="Tanaman padi dengan daun menguning, contoh gejala Tungro" width="518" height="345" loading="lazy" /></div>
+              <div class="disease-meta"><span class="condition-dot dot-tungro"></span> Penyakit padi</div>
+              <h3>Tungro</h3>
+              <p>Foto referensi tanaman padi bergejala Tungro dari koleksi daun TilikPadi.</p>
+            </article>
+            <article class="disease-card reveal reveal-delay-1">
+              <div class="leaf-photo"><img src="img/daun/BACTERAILBLIGHT3_012.jpg" alt="Daun padi dengan gejala hawar daun bakteri" width="300" height="300" loading="lazy" /></div>
+              <div class="disease-meta"><span class="condition-dot dot-blight"></span> Penyakit daun</div>
+              <h3>Hawar Daun Bakteri</h3>
+              <p>Pelajari informasi penyakit dan panduan penanganan awal yang tersedia.</p>
+            </article>
+            <article class="disease-card reveal reveal-delay-2">
+              <div class="leaf-photo"><img src="img/daun/BLAST2_110.jpg" alt="Daun padi dengan gejala penyakit blas" width="300" height="300" loading="lazy" /></div>
+              <div class="disease-meta"><span class="condition-dot dot-blast"></span> Penyakit daun</div>
+              <h3>Blas</h3>
+              <p>Kenali salah satu kondisi yang dapat diperiksa melalui foto daun padi.</p>
+            </article>
+            <article class="disease-card reveal reveal-delay-3">
+              <div class="leaf-photo"><img src="img/daun/bercak coklat.jpg" alt="Daun padi dengan bercak cokelat" width="300" height="300" loading="lazy" /></div>
+              <div class="disease-meta"><span class="condition-dot dot-spot"></span> Penyakit daun</div>
+              <h3>Bercak Cokelat</h3>
+              <p>Temukan ringkasan informasi penyakit pada katalog edukasi aplikasi.</p>
+            </article>
+          </div>
+          <p class="section-footnote reveal">Foto Tungro merupakan referensi galeri, bukan kelas deteksi AI. Hasil pengenalan tetap merupakan panduan awal, bukan pengganti pemeriksaan ahli.</p>
+        </div>
+      </section>
+
+      <section class="how-section section-pad" id="cara-kerja">
+        <div class="container how-grid">
+          <div class="how-copy reveal">
+            <span class="section-kicker">Cara kerja</span>
+            <h2>Dari foto daun menuju langkah yang lebih terarah.</h2>
+            <p>Alur yang ringkas membantu petani mendapatkan informasi awal dan menyimpan catatan pemantauan tanaman.</p>
+            <a class="button button-dark" href="#fitur">Lihat fitur aplikasi <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="steps-list">
+            <article class="step-item reveal">
+              <span class="step-index">01</span>
+              <span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h2l1.5-2h4L15.5 5h2A2.5 2.5 0 0 1 20 7.5v10a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 17.5v-10Z"/><circle cx="12" cy="12.5" r="3.5"/></svg></span>
+              <div><h3>Ambil foto daun</h3><p>Gunakan kamera ponsel atau pilih foto JPG, JPEG, atau PNG dari galeri.</p></div>
+            </article>
+            <article class="step-item reveal">
+              <span class="step-index">02</span>
+              <span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/><path d="M7 7h.01M17 7h.01M7 17h.01M17 17h.01"/></svg></span>
+              <div><h3>Dapatkan pengenalan awal</h3><p>Model YOLOv8 menampilkan kondisi daun beserta nilai keyakinan. Hasil ditampilkan sebagai diagnosis jika nilainya minimal 70%.</p></div>
+            </article>
+            <article class="step-item reveal">
+              <span class="step-index">03</span>
+              <span class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span>
+              <div><h3>Pelajari dan pantau</h3><p>Baca informasi serta saran awal, lalu simpan pemeriksaan untuk memantau perkembangannya.</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="features-section section-pad" id="fitur">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-kicker">Satu aplikasi, dukungan yang berarti</span>
+            <h2>Informasi yang membantu tumbuh lebih terpantau.</h2>
+          </div>
+          <div class="feature-layout">
+            <article class="feature-card feature-primary reveal">
+              <span class="feature-symbol symbol-scan" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none"><path d="M8 17V9h8M32 9h8v8M40 31v8h-8M16 39H8v-8"/><path d="M16 29c5-2 8-7 10-15 5 6 7 11 6 18-6 2-11 1-16-3Z"/><path d="m17 30 14-13"/></svg>
+              </span>
+              <span class="feature-label">01 / Pengenalan daun</span>
+              <h3>Periksa daun dengan bantuan AI.</h3>
+              <p>Model YOLOv8 membantu mengenali empat kondisi daun dan menampilkan tingkat keyakinan hasilnya.</p>
+              <div class="class-pills"><span>Hawar Daun Bakteri</span><span>Blas</span><span>Bercak Cokelat</span><span>Daun Sehat</span></div>
+              <div class="confidence-note"><span aria-hidden="true">✓</span> Hasil di bawah ambang 70% diminta untuk dipindai ulang.</div>
+              <div class="feature-art" aria-hidden="true">
+                <img class="feature-art-photo" src="img/daun/BLAST2_110.jpg" alt="" width="300" height="300" loading="lazy" />
+                <span class="feature-scan-line"></span>
+                <span class="feature-art-dot dot-one"></span><span class="feature-art-dot dot-two"></span>
+              </div>
+            </article>
+            <article class="feature-card reveal reveal-delay-1">
+              <span class="feature-symbol symbol-book" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M9 10.5A4.5 4.5 0 0 1 13.5 6H39v32H13.5A4.5 4.5 0 0 0 9 42V10.5Z"/><path d="M9 11v31M17 14h15M17 20h15M17 26h11"/></svg></span>
+              <span class="feature-label">02 / Belajar</span>
+              <h3>Katalog penyakit bergambar.</h3>
+              <p>Jelajahi informasi penyakit dan tanaman padi sehat sebagai bekal memahami kondisi daun.</p>
+              <span class="feature-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="feature-card reveal reveal-delay-2">
+              <span class="feature-symbol symbol-history" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M8 24a16 16 0 1 0 4.7-11.3L8 17"/><path d="M8 8v9h9M24 14v11l7 4"/></svg></span>
+              <span class="feature-label">03 / Pantau</span>
+              <h3>Riwayat pemeriksaan.</h3>
+              <p>Simpan catatan pemeriksaan untuk membantu melihat perkembangan kondisi tanaman dari waktu ke waktu.</p>
+              <span class="feature-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="feature-card feature-wide reveal">
+              <span class="feature-symbol symbol-offline" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="m8 18 2-7h28l2 7M10 18v19h28V18"/><path d="M18 37V25h12v12M7 7l34 34"/></svg></span>
+              <span class="feature-label">04 / Siap di lapangan</span>
+              <h3>Pemindaian yang dapat dilakukan langsung di ponsel.</h3>
+              <p>Pemeriksaan foto diproses pada perangkat; pemindaian dapat digunakan tanpa koneksi internet. Fitur lain yang memerlukan sinkronisasi akan mengikuti ketersediaan jaringan.</p>
+              <span class="offline-tag"><span></span> Dukungan pemindaian offline</span>
+            </article>
+            <article class="feature-card feature-admin reveal reveal-delay-1">
+              <span class="feature-symbol symbol-admin" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><rect x="7" y="9" width="34" height="25" rx="3"/><path d="M18 41h12M24 34v7M13 16h11M13 21h7M29 22l3 3 6-7"/></svg></span>
+              <span class="feature-label">05 / Pengelolaan</span>
+              <h3>Informasi tetap terkelola.</h3>
+              <p>Portal web khusus admin membantu mengelola pengguna, katalog penyakit, dan memantau aktivitas pemeriksaan.</p>
+              <span class="feature-arrow" aria-hidden="true">↗</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-section section-pad">
+        <div class="container trust-grid">
+          <div class="trust-mark reveal">
+            <img class="trust-logo" src="img/logo/Logo%20Tanpa%20BG.png" alt="Logo TilikPadi dengan ilustrasi padi dan teknologi pertanian" width="4608" height="4608" loading="lazy" />
+          </div>
+          <div class="trust-copy reveal reveal-delay">
+            <span class="section-kicker">Teknologi, dengan batas yang jelas</span>
+            <h2>Informasi awal untuk membantu mengambil langkah berikutnya.</h2>
+            <p>
+              Hasil pengenalan dan rekomendasi TilikPadi ditujukan sebagai panduan
+              awal, bukan diagnosis resmi. Untuk penanganan lebih lanjut, diskusikan
+              kondisi tanaman dengan penyuluh atau tenaga pertanian setempat.
+            </p>
+            <a class="text-link dark-link" href="#pertanyaan">Baca pertanyaan umum <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq-section section-pad" id="pertanyaan">
+        <div class="container faq-grid">
+          <div class="section-heading reveal">
+            <span class="section-kicker">Pertanyaan umum</span>
+            <h2>Yang perlu diketahui sebelum mengenal TilikPadi.</h2>
+            <p>Ringkasan singkat tentang peran dan fitur aplikasi.</p>
+          </div>
+          <div class="faq-list reveal reveal-delay">
+            <details>
+              <summary>Apakah TilikPadi merupakan aplikasi mobile?</summary>
+              <p>Ya. TilikPadi dirancang sebagai aplikasi mobile untuk membantu petani mengenali kondisi daun, mempelajari informasi penyakit, dan mencatat pemeriksaan.</p>
+            </details>
+            <details>
+              <summary>Kondisi daun apa saja yang dapat dikenali?</summary>
+              <p>Aplikasi dirancang untuk mengenali Hawar Daun Bakteri, Blas, Bercak Cokelat, serta kondisi Daun Sehat.</p>
+            </details>
+            <details>
+              <summary>Apakah pemindaian bisa digunakan saat offline?</summary>
+              <p>Pemindaian foto dirancang berjalan langsung di perangkat sehingga dapat digunakan tanpa koneksi internet. Fitur yang membutuhkan sinkronisasi data memerlukan jaringan.</p>
+            </details>
+            <details>
+              <summary>Apakah rekomendasi aplikasi adalah diagnosis resmi?</summary>
+              <p>Bukan. Informasi dan saran yang ditampilkan merupakan panduan penanganan awal. Konsultasikan keputusan perawatan lebih lanjut kepada penyuluh atau tenaga pertanian setempat.</p>
+            </details>
+            <details>
+              <summary>Untuk apa portal web TilikPadi digunakan?</summary>
+              <p>Portal web ditujukan untuk admin atau pengelola agar dapat mengelola data pengguna, katalog penyakit, informasi penanganan, serta aktivitas pemeriksaan.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing-section" id="mulai">
+        <div class="container closing-card reveal">
+          <div class="closing-orb" aria-hidden="true"></div>
+          <div class="closing-copy">
+            <span class="closing-kicker">Tumbuh bersama teknologi</span>
+            <h2>Rawat padi lebih percaya diri, satu langkah setiap waktu.</h2>
+            <p>Kenali fitur TilikPadi dan temukan informasi yang membantu pemantauan tanamanmu.</p>
+          </div>
+          <a class="button button-yellow" href="#beranda">Kembali ke atas <span aria-hidden="true">↑</span></a>
+          <span class="closing-rice" aria-hidden="true">
+            <svg viewBox="0 0 220 190" fill="none">
+              <path d="M95 185c4-58 9-111 34-166" stroke="#B6D68E" stroke-width="4" stroke-linecap="round"/>
+              <path d="M101 131C70 93 47 80 17 70c7 28 34 48 83 63Zm12-28c33-37 60-53 93-61-9 32-38 55-94 67Zm8-34c-16-34-37-56-63-75 1 31 16 53 60 79Z" fill="#73A765"/>
+              <path d="M135 44c3-20 15-33 33-39m-31 47c19-13 37-14 54-7m-57 15c20-5 37 1 50 12" stroke="#FBC02D" stroke-width="2.5" stroke-linecap="round"/>
+              <ellipse cx="168" cy="6" rx="4" ry="8" transform="rotate(32 168 6)" fill="#FBC02D"/>
+              <ellipse cx="191" cy="46" rx="4" ry="8" transform="rotate(81 191 46)" fill="#FBC02D"/>
+              <ellipse cx="184" cy="72" rx="4" ry="8" transform="rotate(118 184 72)" fill="#FBC02D"/>
+            </svg>
+          </span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div>
+          <a class="brand footer-brand" href="#beranda">
+            <span class="brand-mark" aria-hidden="true">
+              <img class="brand-logo" src="img/logo/Logo%20Tanpa%20BG.png" alt="" />
+            </span>
+            <span class="brand-name">tilik<span>padi</span></span>
+          </a>
+          <p class="footer-tagline">Teknologi untuk menemani setiap langkah merawat padi.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#tentang">Tentang</a>
+          <a href="#penyakit">Kenali penyakit</a>
+          <a href="#cara-kerja">Cara kerja</a>
+          <a href="#fitur">Fitur aplikasi</a>
+        </div>
+        <a class="back-to-top" href="#beranda">Kembali ke atas <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span id="current-year">2026</span> TilikPadi. Informasi untuk membantu petani.</span>
+        <span>Dirancang dengan kepedulian pada pertanian lokal.</span>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
