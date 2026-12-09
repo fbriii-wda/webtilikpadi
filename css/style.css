@@ -142,14 +142,12 @@ svg {
 
 .primary-navigation > a:not(.button),
 .footer-links a,
-.back-to-top,
 .text-link {
   transition: color 180ms ease;
 }
 
 .primary-navigation > a:not(.button):hover,
 .footer-links a:hover,
-.back-to-top:hover,
 .text-link:hover {
   color: var(--green);
 }
@@ -177,7 +175,6 @@ svg {
 .primary-navigation a:focus-visible,
 .menu-toggle:focus-visible,
 .footer-links a:focus-visible,
-.back-to-top:focus-visible,
 summary:focus-visible {
   outline: 3px solid rgba(251, 192, 45, 0.8);
   outline-offset: 4px;
@@ -209,6 +206,17 @@ summary:focus-visible {
 .button-green:hover {
   background: var(--green-deep);
   box-shadow: 0 13px 28px rgba(65, 123, 60, 0.3);
+}
+
+.button-download {
+  color: var(--white);
+  background: linear-gradient(135deg, #214f39, #173a2b);
+  box-shadow: 0 10px 24px rgba(23, 58, 43, 0.2);
+}
+
+.button-download:hover {
+  background: linear-gradient(135deg, #173a2b, #102d21);
+  box-shadow: 0 13px 28px rgba(23, 58, 43, 0.28);
 }
 
 .button-yellow {
@@ -324,7 +332,6 @@ summary:focus-visible {
 .text-link {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
   color: var(--forest);
   font-size: 12px;
   font-weight: 600;
@@ -444,18 +451,11 @@ summary:focus-visible {
   text-align: center;
 }
 
-.phone-back,
 .phone-appbar-spacer {
   display: grid;
   width: 24px;
   height: 28px;
   place-items: center;
-}
-
-.phone-back svg {
-  display: block;
-  width: 22px;
-  height: 22px;
   color: var(--green);
 }
 
@@ -605,7 +605,7 @@ summary:focus-visible {
 .intro-grid {
   display: grid;
   grid-template-columns: 1.05fr 0.72fr;
-  align-items: end;
+  align-items: start;
   gap: 100px;
 }
 
@@ -1026,32 +1026,6 @@ summary:focus-visible {
   font-size: 9px;
 }
 
-.confidence-note {
-  position: relative;
-  z-index: 1;
-  display: flex;
-  max-width: 320px;
-  align-items: flex-start;
-  gap: 7px;
-  margin-top: 17px;
-  color: #e4efd9;
-  font-size: 10px;
-  line-height: 1.7;
-}
-
-.confidence-note span {
-  display: grid;
-  width: 15px;
-  height: 15px;
-  flex-shrink: 0;
-  place-items: center;
-  border-radius: 50%;
-  color: var(--forest);
-  background: var(--gold);
-  font-size: 9px;
-  font-weight: 700;
-}
-
 .feature-art {
   position: absolute;
   right: -26px;
@@ -1100,14 +1074,6 @@ summary:focus-visible {
 .dot-two {
   top: 100px;
   left: 155px;
-}
-
-.feature-arrow {
-  position: absolute;
-  right: 22px;
-  bottom: 20px;
-  color: #71936a;
-  font-size: 16px;
 }
 
 .feature-wide {
@@ -1391,17 +1357,6 @@ summary:focus-visible {
   padding-top: 14px;
   color: #c8d4c6;
   font-size: 10px;
-}
-
-.back-to-top {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding-top: 13px;
-  color: #c8d4c6;
-  font-size: 10px;
-  font-weight: 500;
-  white-space: nowrap;
 }
 
 .footer-bottom {
@@ -1966,8 +1921,9 @@ summary:focus-visible {
   }
 
   .feature-art {
-    right: -24px;
-    bottom: -44px;
+    position: relative;
+    inset: auto;
+    margin: 24px -21px -21px auto;
     width: 180px;
     height: 125px;
     transform: rotate(-18deg);
@@ -2050,10 +2006,6 @@ summary:focus-visible {
     gap: 12px 20px;
     padding-top: 0;
     font-size: 9px;
-  }
-
-  .back-to-top {
-    padding-top: 0;
   }
 
   .footer-bottom {
@@ -2362,11 +2314,7 @@ h3,
   font-weight: 700;
 }
 
-.phone-back svg {
-  width: 19px;
-  height: 19px;
-  color: #34733c;
-}
+
 
 .phone-result {
   min-height: 0;
@@ -2642,16 +2590,6 @@ h3,
   animation: rice-sway 7s ease-in-out infinite;
 }
 
-.button > span[aria-hidden="true"],
-.feature-arrow {
-  transition: transform 220ms ease;
-}
-
-.button:hover > span[aria-hidden="true"],
-.feature-card:hover .feature-arrow {
-  transform: translate(3px, -2px);
-}
-
 .feature-symbol,
 .step-icon {
   transition: transform 260ms cubic-bezier(0.2, 0.8, 0.2, 1), background 260ms ease;
@@ -2663,4 +2601,202 @@ h3,
 
 .feature-card:hover .feature-symbol {
   transform: rotate(-5deg) scale(1.06);
+}
+
+body {
+  font-size: 16px;
+}
+
+.primary-navigation {
+  font-size: 13px;
+}
+
+.button {
+  font-size: 14px;
+}
+
+.eyebrow,
+.section-kicker {
+  font-size: 12px;
+}
+
+.text-link {
+  font-size: 14px;
+}
+
+.intro-copy p,
+.section-heading > p,
+.how-copy > p,
+.trust-copy > p {
+  font-size: 15px;
+}
+
+.value-item strong {
+  font-size: 14px;
+}
+
+.value-item small {
+  font-size: 12px;
+}
+
+.disease-meta {
+  font-size: 11px;
+}
+
+.disease-card p,
+.step-item p,
+.feature-card p,
+.faq-list details p,
+.closing-copy p {
+  font-size: 13px;
+}
+
+.section-footnote,
+.feature-label {
+  font-size: 12px;
+}
+
+.step-index {
+  font-size: 12px;
+}
+
+.step-item h3,
+.faq-list summary {
+  font-size: 15px;
+}
+
+.class-pills span,
+.offline-tag {
+  font-size: 11px;
+}
+
+.feature-primary p {
+  font-size: 14px;
+}
+
+.feature-detail {
+  position: relative;
+  z-index: 1;
+  max-width: 325px;
+  margin-top: 21px;
+  padding-left: 14px;
+  border-left: 2px solid rgba(234, 244, 223, 0.45);
+  color: #e4efd9;
+}
+
+.feature-detail strong {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.feature-detail p {
+  margin-top: 5px;
+  color: #d5e5ce;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.value-number {
+  font-size: 18px;
+}
+
+.value-item small {
+  font-size: 14px;
+}
+
+.feature-wide p {
+  font-size: 13px;
+}
+
+.faq-grid .section-heading > p {
+  font-size: 14px;
+}
+
+.closing-kicker {
+  font-size: 11px;
+}
+
+.footer-tagline,
+.footer-links {
+  font-size: 13px;
+}
+
+.footer-bottom {
+  font-size: 11px;
+}
+
+@media (max-width: 820px) {
+  .primary-navigation {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  .eyebrow,
+  .section-kicker {
+    font-size: 11px;
+  }
+
+  .hero-description,
+  .intro-copy p,
+  .section-heading > p,
+  .how-copy > p,
+  .trust-copy > p {
+    font-size: 14px;
+  }
+
+  .hero-actions .button {
+    font-size: 13px;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .value-item small,
+  .section-footnote,
+  .step-item p,
+  .feature-card p,
+  .faq-list details p,
+  .closing-copy p {
+    font-size: 12px;
+  }
+
+  .value-item small {
+    font-size: 14px;
+  }
+
+  .disease-meta {
+    font-size: 10px;
+  }
+
+  .disease-card h3 {
+    font-size: 14px;
+  }
+
+  .disease-card p {
+    font-size: 11px;
+  }
+
+  .step-index {
+    font-size: 11px;
+  }
+
+  .step-item h3,
+  .faq-list summary {
+    font-size: 13px;
+  }
+
+  .class-pills span,
+  .offline-tag {
+    font-size: 10px;
+  }
+
+  .footer-links {
+    font-size: 12px;
+  }
+
+  .footer-bottom {
+    font-size: 10px;
+  }
 }
