@@ -173,6 +173,7 @@ svg {
 .button:focus-visible,
 .text-link:focus-visible,
 .primary-navigation a:focus-visible,
+.fullscreen-toggle:focus-visible,
 .menu-toggle:focus-visible,
 .footer-links a:focus-visible,
 summary:focus-visible {
@@ -1466,6 +1467,10 @@ summary:focus-visible {
     cursor: pointer;
   }
 
+  .fullscreen-toggle {
+    display: none;
+  }
+
   .menu-toggle span {
     width: 17px;
     height: 1.5px;
@@ -2138,6 +2143,31 @@ h3,
   background: rgba(47, 148, 102, 0.1);
 }
 
+.primary-navigation .fullscreen-toggle {
+  display: inline-flex;
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  color: inherit;
+  background: transparent;
+  cursor: pointer;
+  transition: color 180ms ease, background 180ms ease;
+}
+
+.primary-navigation .fullscreen-toggle:hover {
+  color: #1d714d;
+  background: rgba(47, 148, 102, 0.1);
+}
+
+.primary-navigation .fullscreen-toggle:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
 .primary-navigation .nav-cta {
   min-height: 43px;
   margin-left: 8px;
@@ -2256,6 +2286,10 @@ h3,
     padding: 12px 14px;
     border: 0;
     border-radius: 14px;
+  }
+
+  .primary-navigation .fullscreen-toggle {
+    display: none;
   }
 
   .primary-navigation .nav-cta {
