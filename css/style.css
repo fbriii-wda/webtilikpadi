@@ -2799,4 +2799,31 @@ body {
   .footer-bottom {
     font-size: 10px;
   }
+
+  .intro-grid .section-heading,
+  .intro-copy,
+  .how-copy,
+  .features-section .section-heading,
+  .trust-copy,
+  .faq-grid .section-heading {
+    text-align: center;
+  }
+
+  .trust-mark {
+    justify-items: center;
+  }
+
+  .how-copy .button {
+    display: flex;
+    width: fit-content;
+    margin-inline: auto;
+    color: var(--forest);
+    background: var(--white);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+  }
+
+  .how-copy .button:hover {
+    color: var(--forest);
+    background: var(--white);
+  }
 }
